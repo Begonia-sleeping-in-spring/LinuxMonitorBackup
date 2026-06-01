@@ -36,3 +36,4 @@ if [ $COUNT -gt $KEEP_NUM ]; then
 fi
 
 echo "备份完成"
+# 添加crontab配置说明
